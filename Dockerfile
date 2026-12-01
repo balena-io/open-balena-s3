@@ -1,4 +1,4 @@
-FROM balena/open-balena-base:22.2.3-s6-overlay@sha256:4308ba663be832bcde22e8cbf8d00e6ba260434de36d8cf9328a20705f0c76dc
+FROM balena/open-balena-base:22.2.4-s6-overlay@sha256:800dde7707bbc118917c87f29d8cc372cd21741ec6976895b7c8bfc9a3ed6215
 
 VOLUME /export
 
