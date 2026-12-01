@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v22.2.4
+      hash: 6144db1681f3beaa6e26a478fcbc5c9954ce0f98
+      body: |
+        Update balena/open-balena-base from 22.2.3 to 22.2.4
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Node.js to v26.14.0
+              hash: a4e9192b5115221653f3373c65ec263a6a3e1d70
+              body: |
+                Update node from 26.13.1 to 26.14.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: open-balena-base-22.2.4
+          title: ""
+          date: 2026-12-01T00:13:04.431Z
+  version: 3.0.87
+  title: ""
+  date: 2026-12-01T01:39:49.985Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v22.2.3
       hash: 5eb553b6ff73b2b927d4c0a9f77f48fe1ac19864
       body: |
