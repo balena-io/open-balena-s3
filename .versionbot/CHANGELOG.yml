@@ -1,4 +1,22 @@
 - commits:
+    - subject: Move s6 user bundle to user-bundles.d and bump open-balena-base to
+        v23.0.0
+      hash: ef94b810412e41715ff64926aa1bb9136c9f87f0
+      body: |
+        s6-overlay 3.2.3.2 deprecated user bundles in s6-rc.d, and
+        open-balena-base v23 refuses to boot if s6-rc.d/user still exists. The
+        two have to land together.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 3.0.92
+  title: ""
+  date: 2026-12-08T21:38:31.876Z
+- commits:
     - subject: Update dependency pgsty/mc to RELEASE.2026-12-07T07-00-00Z
       hash: df6b012a35d4dbc12fff82ce0c5f7e06bed11926
       body: >
