@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v23.0.1
+      hash: ef0af08732d4fcbfb3cc4a2da2a0c80b4420679f
+      body: |
+        Update balena/open-balena-base from 23.0.0 to 23.0.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Node.js to v26.15.0
+              hash: c4eb05240860acec31ccc6cefdca9f01a7a5c64b
+              body: |
+                Update node from 26.14.0 to 26.15.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: open-balena-base-23.0.1
+          title: ""
+          date: 2026-12-09T10:17:07.299Z
+  version: 3.0.93
+  title: ""
+  date: 2026-12-09T11:16:02.232Z
+- commits:
     - subject: Move s6 user bundle to user-bundles.d and bump open-balena-base to
         v23.0.0
       hash: ef94b810412e41715ff64926aa1bb9136c9f87f0
