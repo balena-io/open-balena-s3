@@ -1,4 +1,18 @@
 - commits:
+    - subject: Update dependency pgsty/mc to RELEASE.2026-12-16T00-00-00Z
+      hash: afae679cb66c18dc799723c67e93637ba22023ba
+      body: >
+        Update pgsty/mc from RELEASE.2026-12-07T07-00-00Z to
+        RELEASE.2026-12-16T00-00-00Z
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.94
+  title: ""
+  date: 2026-12-15T21:10:21.839Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v23.0.1
       hash: ef0af08732d4fcbfb3cc4a2da2a0c80b4420679f
       body: |
