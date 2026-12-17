@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v23.0.2
+      hash: 4d0a5755b36da8d2941a00ebdd1931fe4ce2566c
+      body: |
+        Update balena/open-balena-base from 23.0.1 to 23.0.2
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update Node.js to v26.15.1
+              hash: 0cf16e12750ba6465f5edcb505f5bcdc85ad40b0
+              body: |
+                Update node from 26.15.0 to 26.15.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: open-balena-base-23.0.2
+          title: ""
+          date: 2026-12-17T17:13:08.871Z
+  version: 3.0.96
+  title: ""
+  date: 2026-12-17T18:11:53.215Z
+- commits:
     - subject: Update dependency pgsty/silo to RELEASE.2026-12-16T00-00-00Z
       hash: d1539ab970c0e5bb80ca686d5d642463b1746783
       body: >
