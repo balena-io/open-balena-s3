@@ -1,4 +1,18 @@
 - commits:
+    - subject: Update dependency pgsty/silo to RELEASE.2026-12-26T00-00-00Z
+      hash: b2fba8227a891a79f4999f12009a1524ebf78237
+      body: >
+        Update pgsty/silo from RELEASE.2026-12-16T00-00-00Z to
+        RELEASE.2026-12-26T00-00-00Z
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.99
+  title: ""
+  date: 2026-12-25T18:10:43.661Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v23.0.4
       hash: 09c0b8529c7ec3e39f4198cf781be90de6060941
       body: |
