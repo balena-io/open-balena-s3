@@ -1,4 +1,18 @@
 - commits:
+    - subject: Update dependency pgsty/mc to RELEASE.2026-12-26T00-00-00Z
+      hash: 155d4cde4855a8224caca89245051868368c3545
+      body: >
+        Update pgsty/mc from RELEASE.2026-12-16T00-00-00Z to
+        RELEASE.2026-12-26T00-00-00Z
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 3.0.100
+  title: ""
+  date: 2026-12-26T04:05:02.783Z
+- commits:
     - subject: Update dependency pgsty/silo to RELEASE.2026-12-26T00-00-00Z
       hash: b2fba8227a891a79f4999f12009a1524ebf78237
       body: >
